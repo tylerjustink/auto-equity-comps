@@ -47,6 +47,14 @@ The script writes an Excel workbook, which has two sheets:
 - Multiples that aren't meaningful show as `NM`.
 - Formatting follows standard investment banking conventions.
 
+## Repository contents
+
+| File | What it does |
+| :--- | :--- |
+| `comps_tracker.py` | Pulls the data and builds the workbook |
+| `validate_comps.py` | Validates the generated workbook |
+| `refresh_tracker.bat` | Reruns the tracker on Windows with a double-click |
+
 ## Getting started
 
 ### Prerequisites
@@ -63,13 +71,19 @@ python -m pip install yfinance openpyxl
 
 ### Usage
 
-Run it from the repository root:
+Run the tracker from the repository root:
 
 ```bash
 python comps_tracker.py
 ```
 
-The workbook is saved in the same folder as the script. Run it again to refresh the data.
+The workbook is saved in the same folder as the script. To refresh the data on Windows, double-click `refresh_tracker.bat` instead of using the command line.
+
+To check the output, run the validator:
+
+```bash
+python validate_comps.py
+```
 
 ## Data limitations
 
