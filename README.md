@@ -53,7 +53,7 @@ The script writes an Excel workbook, which has two sheets:
 | :--- | :--- |
 | `comps_tracker.py` | Pulls the data and builds the workbook |
 | `validate_comps.py` | Validates the generated workbook |
-| `refresh_tracker.bat` | Reruns the tracker on Windows with a double-click |
+| `Update_Comps.bat` | Reruns the tracker on Windows with a double-click |
 
 ## Getting started
 
